@@ -1,0 +1,12 @@
+{
+  "name": "task-2-rich-domain-model",
+  "version": "1.0.0",
+  "description": "Rich domain model: Order, OrderItem, Product, DiscountPolicy",
+  "main": "demo.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node demo.js",
+    "demo:errors": "node demo-errors.js",
+    "test": "node --test"
+  }
+}
